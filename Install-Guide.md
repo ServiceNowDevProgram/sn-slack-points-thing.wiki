@@ -14,6 +14,7 @@
 
 ## Connect them together
 * Place token into property 'x_snc_slack_points.slack_bot_token' 
+* Do this outside of the scope of the Points Thing App, or else when you commit your changes, Slack will automatically disable your token when it does a scan of GitHub and sees that you accidentally placed your private token online.
 
 ## Testing
 * Invite your bot to a Slack channel
