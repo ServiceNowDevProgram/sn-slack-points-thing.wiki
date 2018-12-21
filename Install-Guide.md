@@ -1,6 +1,7 @@
 ## Install in SN
 * Fork this repo to your own GitHub account
 * Link to your PDI via Studio's Source Control
+   * Ensure that you are on the Master branch in Studio.
 
 ## Create App, Install into Slack
 * Create new Slack app (in an instance where you are an admin, not in SNDevs) (https://api.slack.com/apps/new)
